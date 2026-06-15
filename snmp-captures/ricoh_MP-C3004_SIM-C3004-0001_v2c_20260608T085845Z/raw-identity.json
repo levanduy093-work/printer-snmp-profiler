@@ -1,0 +1,47 @@
+[
+  {
+    "oid": "1.3.6.1.2.1.1.1.0",
+    "name": "sysDescr",
+    "type": "DisplayString",
+    "rawValue": "Ricoh Aficio MP C3004 Simulator",
+    "decodedValue": "Ricoh Aficio MP C3004 Simulator",
+    "source": "identity",
+    "root": "identity"
+  },
+  {
+    "oid": "1.3.6.1.2.1.1.2.0",
+    "name": "sysObjectID",
+    "type": "NoSuchInstance",
+    "rawValue": "No Such Instance currently exists at this OID",
+    "decodedValue": "No Such Instance currently exists at this OID",
+    "source": "identity",
+    "root": "identity"
+  },
+  {
+    "oid": "1.3.6.1.2.1.1.3.0",
+    "name": "sysUpTime",
+    "type": "TimeTicks",
+    "rawValue": "123456789",
+    "decodedValue": 123456789,
+    "source": "identity",
+    "root": "identity"
+  },
+  {
+    "oid": "1.3.6.1.2.1.1.5.0",
+    "name": "sysName",
+    "type": "DisplayString",
+    "rawValue": "PRINTER-SIM-01",
+    "decodedValue": "PRINTER-SIM-01",
+    "source": "identity",
+    "root": "identity"
+  },
+  {
+    "oid": "responseTimeMs",
+    "name": "responseTimeMs",
+    "type": "Gauge32",
+    "rawValue": "43",
+    "decodedValue": 43,
+    "source": "identity",
+    "root": "identity"
+  }
+]

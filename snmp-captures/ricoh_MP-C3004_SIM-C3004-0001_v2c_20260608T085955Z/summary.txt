@@ -1,0 +1,13 @@
+printer-snmp-profiler summary
+Output: /Users/levanduy/printer-snmp-profiler/snmp-captures/ricoh_MP-C3004_SIM-C3004-0001_v2c_20260608T085955Z
+Device: 127.0.0.1:161
+Vendor selected/detected: ricoh/ricoh
+Model: MP C3004
+Serial: SIM-C3004-0001
+SNMP version: v2c
+OID counts: identity=5, standard=23, vendor=6
+Decoded metrics: 25
+Cancelled: False
+Errors:
+
+Use scan-report.json and candidate-profile.json as input for FleetLink vendor profile work.

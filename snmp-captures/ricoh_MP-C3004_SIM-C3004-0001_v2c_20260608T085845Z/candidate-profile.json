@@ -1,0 +1,165 @@
+{
+  "vendor": "ricoh",
+  "model": "MP C3004",
+  "snmpVersionTested": "v2c",
+  "identity": {
+    "sysDescr": "Ricoh Aficio MP C3004 Simulator",
+    "sysObjectId": "No Such Instance currently exists at this OID",
+    "sysName": "PRINTER-SIM-01",
+    "sysUpTime": "123456789",
+    "serial": "SIM-C3004-0001"
+  },
+  "metrics": {
+    "identity": [
+      {
+        "metricName": "sysDescr",
+        "oid": "1.3.6.1.2.1.1.1.0",
+        "sampleValue": "Ricoh Aficio MP C3004 Simulator",
+        "type": "DisplayString",
+        "unit": "text",
+        "confidence": "high",
+        "source": "standard",
+        "notes": "Standard System-MIB sysDescr."
+      },
+      {
+        "metricName": "uptime",
+        "oid": "1.3.6.1.2.1.1.3.0",
+        "sampleValue": 123456789,
+        "type": "TimeTicks",
+        "unit": "ticks",
+        "confidence": "high",
+        "source": "standard",
+        "notes": "Standard System-MIB sysUpTime."
+      },
+      {
+        "metricName": "sysName",
+        "oid": "1.3.6.1.2.1.1.5.0",
+        "sampleValue": "PRINTER-SIM-01",
+        "type": "DisplayString",
+        "unit": "text",
+        "confidence": "high",
+        "source": "standard",
+        "notes": "Standard System-MIB sysName."
+      },
+      {
+        "metricName": "serial",
+        "oid": "1.3.6.1.2.1.43.5.1.1.17.1",
+        "sampleValue": "SIM-C3004-0001",
+        "type": "OctetString",
+        "unit": "text",
+        "confidence": "high",
+        "source": "standard",
+        "notes": "Printer-MIB serial number."
+      },
+      {
+        "metricName": "serial",
+        "oid": "1.3.6.1.2.1.43.5.1.1.17.1.1",
+        "sampleValue": "SIM-C3004-0001",
+        "type": "OctetString",
+        "unit": "text",
+        "confidence": "high",
+        "source": "standard",
+        "notes": "Printer-MIB serial number."
+      }
+    ],
+    "network": [
+      {
+        "metricName": "responseTimeMs",
+        "oid": "responseTimeMs",
+        "sampleValue": 43,
+        "type": "Gauge32",
+        "unit": "milliseconds",
+        "confidence": "high",
+        "source": "identity",
+        "notes": "Measured SNMP GET response time."
+      }
+    ],
+    "counter": [
+      {
+        "metricName": "counterTotal",
+        "oid": "1.3.6.1.2.1.43.10.2.1.4.1.1",
+        "sampleValue": 42069,
+        "type": "Integer",
+        "unit": "pages",
+        "confidence": "high",
+        "source": "standard",
+        "notes": "Printer-MIB prtMarkerLifeCount."
+      },
+      {
+        "metricName": "counterPowerOn",
+        "oid": "1.3.6.1.2.1.43.10.2.1.5.1.1",
+        "sampleValue": 26000,
+        "type": "Integer",
+        "unit": "pages",
+        "confidence": "medium",
+        "source": "standard",
+        "notes": "Printer-MIB prtMarkerPowerOnCount."
+      },
+      {
+        "metricName": "counterPowerOn",
+        "oid": "1.3.6.1.2.1.43.10.2.1.5.1.2",
+        "sampleValue": 16069,
+        "type": "Integer",
+        "unit": "pages",
+        "confidence": "medium",
+        "source": "standard",
+        "notes": "Printer-MIB prtMarkerPowerOnCount."
+      }
+    ],
+    "toner": [
+      {
+        "metricName": "blackToner",
+        "oid": "1.3.6.1.2.1.43.11.1.1.9.1.1",
+        "sampleValue": 90.0,
+        "type": "Integer",
+        "unit": "percent",
+        "confidence": "high",
+        "source": "standard",
+        "notes": "Printer-MIB supplies level divided by max capacity."
+      },
+      {
+        "metricName": "cyanToner",
+        "oid": "1.3.6.1.2.1.43.11.1.1.9.1.2",
+        "sampleValue": 80.0,
+        "type": "Integer",
+        "unit": "percent",
+        "confidence": "high",
+        "source": "standard",
+        "notes": "Printer-MIB supplies level divided by max capacity."
+      },
+      {
+        "metricName": "magentaToner",
+        "oid": "1.3.6.1.2.1.43.11.1.1.9.1.3",
+        "sampleValue": 70.0,
+        "type": "Integer",
+        "unit": "percent",
+        "confidence": "high",
+        "source": "standard",
+        "notes": "Printer-MIB supplies level divided by max capacity."
+      },
+      {
+        "metricName": "yellowToner",
+        "oid": "1.3.6.1.2.1.43.11.1.1.9.1.4",
+        "sampleValue": 60.0,
+        "type": "Integer",
+        "unit": "percent",
+        "confidence": "high",
+        "source": "standard",
+        "notes": "Printer-MIB supplies level divided by max capacity."
+      }
+    ],
+    "tray": [
+      {
+        "metricName": "tray1.1_remaining",
+        "oid": "1.3.6.1.2.1.43.8.2.1.10.1.1",
+        "sampleValue": 500,
+        "type": "Integer",
+        "unit": "sheets",
+        "confidence": "medium",
+        "source": "standard",
+        "notes": "Printer-MIB tray remaining field."
+      }
+    ]
+  },
+  "modelExceptions": {}
+}

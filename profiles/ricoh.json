@@ -1,0 +1,21 @@
+{
+  "vendor": "ricoh",
+  "enterpriseRoot": "1.3.6.1.4.1.367",
+  "notes": "Ricoh SNMP profile containing discovered vendor-private OIDs for status and detailed page counters.",
+  "metrics": {
+    "identity": {
+      "model": "1.3.6.1.4.1.367.1.1.1.1.0",
+      "serial": "1.3.6.1.4.1.367.1.1.1.2.0"
+    },
+    "counters": {
+      "counterColor": "1.3.6.1.4.1.367.3.2.1.2.19.1",
+      "counterBlack": "1.3.6.1.4.1.367.3.2.1.2.19.2"
+    },
+    "tray": {
+      "paperStatus": "1.3.6.1.4.1.367.1.1.1.3.0"
+    },
+    "alert": {
+      "errorStatus": "1.3.6.1.4.1.367.1.1.1.4.0"
+    }
+  }
+}

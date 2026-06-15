@@ -1,0 +1,209 @@
+[
+  {
+    "oid": "1.3.6.1.2.1.1.1.0",
+    "name": "sysDescr",
+    "type": "DisplayString",
+    "rawValue": "Ricoh Aficio MP C3004 Simulator",
+    "decodedValue": "Ricoh Aficio MP C3004 Simulator",
+    "source": "standard",
+    "root": "1.3.6.1.2.1.1"
+  },
+  {
+    "oid": "1.3.6.1.2.1.1.3.0",
+    "name": "sysUpTime",
+    "type": "TimeTicks",
+    "rawValue": "123456789",
+    "decodedValue": 123456789,
+    "source": "standard",
+    "root": "1.3.6.1.2.1.1"
+  },
+  {
+    "oid": "1.3.6.1.2.1.1.5.0",
+    "name": "sysName",
+    "type": "DisplayString",
+    "rawValue": "PRINTER-SIM-01",
+    "decodedValue": "PRINTER-SIM-01",
+    "source": "standard",
+    "root": "1.3.6.1.2.1.1"
+  },
+  {
+    "oid": "1.3.6.1.2.1.25.3.2.1.5.1",
+    "name": "unknown",
+    "type": "Integer",
+    "rawValue": "2",
+    "decodedValue": 2,
+    "source": "standard",
+    "root": "1.3.6.1.2.1.25"
+  },
+  {
+    "oid": "1.3.6.1.2.1.43.5.1.1.16.1",
+    "name": "prtGeneralPrinterName",
+    "type": "Integer",
+    "rawValue": "3",
+    "decodedValue": 3,
+    "source": "standard",
+    "root": "1.3.6.1.2.1.43"
+  },
+  {
+    "oid": "1.3.6.1.2.1.43.5.1.1.17.1",
+    "name": "prtGeneralSerialNumber",
+    "type": "OctetString",
+    "rawValue": "SIM-C3004-0001",
+    "decodedValue": "SIM-C3004-0001",
+    "source": "standard",
+    "root": "1.3.6.1.2.1.43"
+  },
+  {
+    "oid": "1.3.6.1.2.1.43.5.1.1.17.1.1",
+    "name": "prtGeneralSerialNumber",
+    "type": "OctetString",
+    "rawValue": "SIM-C3004-0001",
+    "decodedValue": "SIM-C3004-0001",
+    "source": "standard",
+    "root": "1.3.6.1.2.1.43"
+  },
+  {
+    "oid": "1.3.6.1.2.1.43.8.2.1.10.1.1",
+    "name": "unknown",
+    "type": "Integer",
+    "rawValue": "500",
+    "decodedValue": 500,
+    "source": "standard",
+    "root": "1.3.6.1.2.1.43"
+  },
+  {
+    "oid": "1.3.6.1.2.1.43.10.2.1.4.1.1",
+    "name": "prtMarkerLifeCount",
+    "type": "Integer",
+    "rawValue": "42069",
+    "decodedValue": 42069,
+    "source": "standard",
+    "root": "1.3.6.1.2.1.43"
+  },
+  {
+    "oid": "1.3.6.1.2.1.43.10.2.1.5.1.1",
+    "name": "prtMarkerPowerOnCount",
+    "type": "Integer",
+    "rawValue": "26000",
+    "decodedValue": 26000,
+    "source": "standard",
+    "root": "1.3.6.1.2.1.43"
+  },
+  {
+    "oid": "1.3.6.1.2.1.43.10.2.1.5.1.2",
+    "name": "prtMarkerPowerOnCount",
+    "type": "Integer",
+    "rawValue": "16069",
+    "decodedValue": 16069,
+    "source": "standard",
+    "root": "1.3.6.1.2.1.43"
+  },
+  {
+    "oid": "1.3.6.1.2.1.43.11.1.1.6.1.1",
+    "name": "prtMarkerSuppliesDescription",
+    "type": "OctetString",
+    "rawValue": "Black Toner",
+    "decodedValue": "Black Toner",
+    "source": "standard",
+    "root": "1.3.6.1.2.1.43"
+  },
+  {
+    "oid": "1.3.6.1.2.1.43.11.1.1.6.1.2",
+    "name": "prtMarkerSuppliesDescription",
+    "type": "OctetString",
+    "rawValue": "Cyan Toner",
+    "decodedValue": "Cyan Toner",
+    "source": "standard",
+    "root": "1.3.6.1.2.1.43"
+  },
+  {
+    "oid": "1.3.6.1.2.1.43.11.1.1.6.1.3",
+    "name": "prtMarkerSuppliesDescription",
+    "type": "OctetString",
+    "rawValue": "Magenta Toner",
+    "decodedValue": "Magenta Toner",
+    "source": "standard",
+    "root": "1.3.6.1.2.1.43"
+  },
+  {
+    "oid": "1.3.6.1.2.1.43.11.1.1.6.1.4",
+    "name": "prtMarkerSuppliesDescription",
+    "type": "OctetString",
+    "rawValue": "Yellow Toner",
+    "decodedValue": "Yellow Toner",
+    "source": "standard",
+    "root": "1.3.6.1.2.1.43"
+  },
+  {
+    "oid": "1.3.6.1.2.1.43.11.1.1.8.1.1",
+    "name": "prtMarkerSuppliesMaxCapacity",
+    "type": "Integer",
+    "rawValue": "100",
+    "decodedValue": 100,
+    "source": "standard",
+    "root": "1.3.6.1.2.1.43"
+  },
+  {
+    "oid": "1.3.6.1.2.1.43.11.1.1.8.1.2",
+    "name": "prtMarkerSuppliesMaxCapacity",
+    "type": "Integer",
+    "rawValue": "100",
+    "decodedValue": 100,
+    "source": "standard",
+    "root": "1.3.6.1.2.1.43"
+  },
+  {
+    "oid": "1.3.6.1.2.1.43.11.1.1.8.1.3",
+    "name": "prtMarkerSuppliesMaxCapacity",
+    "type": "Integer",
+    "rawValue": "100",
+    "decodedValue": 100,
+    "source": "standard",
+    "root": "1.3.6.1.2.1.43"
+  },
+  {
+    "oid": "1.3.6.1.2.1.43.11.1.1.8.1.4",
+    "name": "prtMarkerSuppliesMaxCapacity",
+    "type": "Integer",
+    "rawValue": "100",
+    "decodedValue": 100,
+    "source": "standard",
+    "root": "1.3.6.1.2.1.43"
+  },
+  {
+    "oid": "1.3.6.1.2.1.43.11.1.1.9.1.1",
+    "name": "prtMarkerSuppliesLevel",
+    "type": "Integer",
+    "rawValue": "90",
+    "decodedValue": 90,
+    "source": "standard",
+    "root": "1.3.6.1.2.1.43"
+  },
+  {
+    "oid": "1.3.6.1.2.1.43.11.1.1.9.1.2",
+    "name": "prtMarkerSuppliesLevel",
+    "type": "Integer",
+    "rawValue": "80",
+    "decodedValue": 80,
+    "source": "standard",
+    "root": "1.3.6.1.2.1.43"
+  },
+  {
+    "oid": "1.3.6.1.2.1.43.11.1.1.9.1.3",
+    "name": "prtMarkerSuppliesLevel",
+    "type": "Integer",
+    "rawValue": "70",
+    "decodedValue": 70,
+    "source": "standard",
+    "root": "1.3.6.1.2.1.43"
+  },
+  {
+    "oid": "1.3.6.1.2.1.43.11.1.1.9.1.4",
+    "name": "prtMarkerSuppliesLevel",
+    "type": "Integer",
+    "rawValue": "60",
+    "decodedValue": 60,
+    "source": "standard",
+    "root": "1.3.6.1.2.1.43"
+  }
+]

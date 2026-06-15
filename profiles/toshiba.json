@@ -1,0 +1,5 @@
+{
+  "vendor": "toshiba",
+  "enterpriseRoot": "1.3.6.1.4.1.1129",
+  "notes": "Seed profile only. Vendor-private OIDs discovered by scans must be treated as candidates until field-confirmed."
+}
